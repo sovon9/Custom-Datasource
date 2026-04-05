@@ -2,18 +2,18 @@ package com.sovon9.Custom_Datasource.entity;
 
 import jakarta.persistence.*;
 
-@Entity
-@Table(name = "production_line")
+//@Entity
+//@Table(name = "production_line")
 public class ProductionLine {
 
-    @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
+//    @Id
+//    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private String id;
-    @Column
+//    @Column
     private String plant_id;
-    @Column
+//    @Column
     private String name;
-    @Column
+//    @Column
     private String status;
 
     public String getId() {
